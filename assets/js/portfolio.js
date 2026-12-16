@@ -71,18 +71,19 @@
     requestAnimationFrame(tick);
   }
 
-  // 4. Interactive Cyber Terminal
+  // 4. Interactive Personal Terminal (arnab@halder:~$)
   var termOut = document.getElementById("term-output");
   var termIn = document.getElementById("term-input");
   var COMMANDS = {
-    help: "Commands: whoami | projects | thm | certs | journey | skills | contact | clear",
-    whoami: "Arnab Raju Halder — Second Year B.Sc. IT @ Elphinstone College, Mumbai | Cybersecurity & Gen AI @ IT Vedant.\nCreator of BE A MASTERMIND (ROCK BANK LAB 2.0) & Night Hunter. TryHackMe Top 30%.",
-    projects: "1) BE A MASTERMIND — ROCK BANK LAB 2.0 (20 OWASP Labs, PostgreSQL, WAF, QR/HMAC Certs)\n2) Night Hunter (6 Security Engines, 100% Precision, 0.00% FPR, <3s 65k port sweep)\n3) Digital Footprint Analyzer (OSINT Username & IP/ASN profiler)\n4) College Campus LAN Network (Cisco OSPF/DHCP multi-tier topology)",
-    thm: "TryHackMe @ArnabCS (Top 30%): Splunk Exploring SPL (13K+ LinkedIn impressions), Advent of Cyber 2025 (Race Conditions), Mr. Robot CTF Badge, Guided Pentest: Web, Vulnversity, Blue.",
-    certs: "IT Vedant Ethical Hacking (ITV6af591a5430eb) | Networking & OS (ITV6aa8f07553e13) | Python for Cyber Security (ITV6ace169f6fe3d) | Simplilearn C (8760564) | Udemy C++.",
-    journey: "2023 Divine Providence High School -> 2023-25 HSC Science (Elphinstone) -> 2025-28 B.Sc. IT + IT Vedant Cybersecurity & Gen AI -> 2026 Ventix Global Internship + Night Hunter + BE A MASTERMIND 2.0.",
-    skills: "SOC/SIEM, VAPT, Kali Linux, Burp Suite, Metasploit, Nmap, Nessus, Nikto, Hydra, Wireshark, Python, Flask, JavaScript, C/C++, PostgreSQL, OSPF/TCP-IP.",
-    contact: "LinkedIn: linkedin.com/in/arnabhalder04\nGitHub: github.com/ArnabHalder-CS\nEmail: halderarnab827@gmail.com | beamastermind.l4b@gmail.com"
+    help: "Commands: whoami | journey | thm | certs | projects | creative | skills | contact | clear",
+    whoami: "Arnab Raju Halder — Mumbai, India\nB.Sc. Information Technology @ Elphinstone College (2025-2028) | Cybersecurity & Ethical Hacking + Gen AI @ IT Vedant.\nTryHackMe Top 30% | Creative Poet & Security Software Builder.",
+    journey: "2023 Divine Providence High School -> 2023-25 HSC Science (Elphinstone) -> 2025-28 B.Sc. IT + IT Vedant -> Apr-Jun 2026 Ventix Global Intern -> Jul-Sep 2026 IT Vedant Certs -> TryHackMe Top 30% + Night Hunter + BE A MASTERMIND 2.0.",
+    thm: "TryHackMe @ArnabCS (Top 30%): Splunk Exploring SPL (142 likes / 13,004+ impressions), Advent of Cyber 2025 (Race Conditions), Mr. Robot CTF Badge, Guided Pentest: Web, Vulnversity, Blue.",
+    certs: "IT Vedant: Ethical Hacking (ITV6af591a5430eb) | Networking & OS (ITV6aa8f07553e13) | Python for Cyber Security (ITV6ace169f6fe3d)\nSimplilearn C Basics (8760564) | Udemy C++ Programming.",
+    projects: "Built 4 major engineering & security projects:\n1) Night Hunter (31K LOC, 6 engines, 100% precision, <3s 65k sweep)\n2) BE A MASTERMIND — ROCK BANK LAB 2.0 (20 OWASP challenges & hardened academy)\n3) Digital Footprint Analyzer (OSINT username & IP/ASN engine)\n4) College Campus LAN Network (Cisco OSPF + DHCP multi-tier topology)",
+    creative: "Languages: English, Hindi, Bengali.\nBeyond code: Writing poetry & creative problem-solving — bringing lateral thinking to security analysis and product design.",
+    skills: "30 verified skills: VAPT, SOC 1, Splunk, Kali Linux, Burp Suite, Metasploit, Nmap, Nessus, Nikto, Hydra, Wireshark, Python, Flask, C++, HTML, Cisco Packet Tracer, TCP/IP, Linux, Windows.",
+    contact: "LinkedIn: linkedin.com/in/arnabhalder04\nGitHub: github.com/ArnabHalder-CS\nTryHackMe: tryhackme.com/p/ArnabCS\nEmail: halderarnab827@gmail.com"
   };
 
   function runCommand(raw) {
@@ -95,7 +96,7 @@
     }
     var p = document.createElement("div");
     p.className = "term-line";
-    p.innerHTML = '<span class="term-prompt">arnab@cyberrange:~$</span> ' + cmd.replace(/</g, "&lt;");
+    p.innerHTML = '<span class="term-prompt">arnab@halder:~$</span> ' + cmd.replace(/</g, "&lt;");
     termOut.appendChild(p);
 
     var r = document.createElement("div");
@@ -132,18 +133,7 @@
     });
   });
 
-  // 6. Flagship Project Switcher
-  document.querySelectorAll("[data-proj-tab]").forEach(function (tab) {
-    tab.addEventListener("click", function () {
-      var id = tab.getAttribute("data-proj-tab");
-      document.querySelectorAll("[data-proj-tab]").forEach(function (t) { t.classList.toggle("is-active", t === tab); });
-      document.querySelectorAll("[data-proj-pane]").forEach(function (pane) {
-        pane.classList.toggle("is-active", pane.getAttribute("data-proj-pane") === id);
-      });
-    });
-  });
-
-  // 7. 30-Skill Arsenal Filter
+  // 6. 30-Skill Arsenal Filter
   document.querySelectorAll("[data-sfilter]").forEach(function (btn) {
     btn.addEventListener("click", function () {
       var cat = btn.getAttribute("data-sfilter");
@@ -154,7 +144,7 @@
     });
   });
 
-  // 8. Scroll Reveal
+  // 7. Scroll Reveal
   var reveals = document.querySelectorAll(".reveal");
   if ("IntersectionObserver" in window && reveals.length) {
     var obs = new IntersectionObserver(function (entries) {
@@ -170,7 +160,7 @@
     reveals.forEach(function (el) { el.classList.add("is-visible"); });
   }
 
-  // 9. Copy Email helper
+  // 8. Copy Email helper
   var copyEmailBtn = document.getElementById("copy-email-btn");
   if (copyEmailBtn) {
     copyEmailBtn.addEventListener("click", function () {

@@ -1,35 +1,31 @@
-# Arnab Halder
+# Arnab Halder — Personal Cybersecurity Portfolio
 
-> Second Year B.Sc. Information Technology student at Elphinstone College, Mumbai | Cybersecurity & Ethical Hacking with Gen AI trainee at IT Vedant | TryHackMe Top 30% (`@ArnabCS`).
-> Creator & Lead Developer of **BE A MASTERMIND — ROCK BANK LAB 2.0** and **Night Hunter**.
+> Second Year B.Sc. Information Technology student at Elphinstone College, Mumbai | Cybersecurity & Ethical Hacking with Gen AI trainee at IT Vedant | TryHackMe Top 30% (`@ArnabCS`) | Poet & Security Software Builder.
 
-## Official Identity Links
+## Official Profile Links
 - **Personal Portfolio:** https://arnabhalder-cs.github.io/
 - **LinkedIn:** https://www.linkedin.com/in/arnabhalder04
 - **GitHub Profile:** https://github.com/ArnabHalder-CS
 - **TryHackMe Profile:** https://tryhackme.com/p/ArnabCS
-- **Flagship Project Showcase:** https://be-a-mastermind.onrender.com/
-- **Live Cloud Cyber Range:** https://rockbank-academy.onrender.com/
-- **Night Hunter Live Engine:** https://night-hunter-0br7.onrender.com
-- **Contact Emails:** halderarnab827@gmail.com | beamastermind.l4b@gmail.com
+- **Direct Contact Email:** halderarnab827@gmail.com
 
 ## Education & Experience
 - **B.Sc. Information Technology (B.Sc. I.T.):** Elphinstone College, Mumbai (2025 – 2028)
 - **Cybersecurity & Ethical Hacking with Generative AI:** IT Vedant Education Pvt. Ltd., Andheri
-- **Sales & Marketing Intern:** Ventix Global (Apr 2026 – Jun 2026) — converted 2 colleges into event management partners
+- **Sales & Marketing Intern:** Ventix Global (Apr 2026 – Jun 2026) — onboarded 2 colleges as event partners
 - **HSC Science:** Elphinstone College, Mumbai (2023 – 2025)
 - **SSC:** Divine Providence High School (2023)
 
-## Verified Certifications & Credentials
+## Verified Certifications & Achievements
+- **TryHackMe Top 30% (`@ArnabCS`):** Splunk: Exploring SPL (142 likes, 13,004+ impressions on LinkedIn), Mr. Robot CTF badge, Advent of Cyber 2025 (Race Conditions), Guided Pentest: Web, Vulnversity, Blue.
 - **Ethical Hacking** — ITvedant Education Pvt. Ltd. (Sep 2026 · ID: `ITV6af591a5430eb`)
 - **Networking and OS Fundamentals** — ITvedant Education Pvt. Ltd. (Aug 2026 · ID: `ITV6aa8f07553e13`)
 - **Python for Cyber Security** — ITvedant Education Pvt. Ltd. (Jul 2026 · ID: `ITV6ace169f6fe3d`)
 - **Fundamental of C++ Programming** — Udemy (Mar 2026)
 - **C Programming Basics** — Simplilearn (Aug 2025 · ID: `8760564`)
 
-## Key Projects & Achievements
-1. **BE A MASTERMIND — ROCK BANK LAB 2.0:** 100% online cloud cyber range + 20 OWASP banking vulnerabilities (`/bank`), PostgreSQL connection pooling, Layer-7 Flood Shield, Virtual Waiting Room, Cloudflare proxy security, 73 passing pytest tests, and QR/Code-128/HMAC Completion Certificates.
-2. **Night Hunter (https://night-hunter-0br7.onrender.com):** 6-engine defensive security tool (31,000 LOC, 69 Python modules + React frontend) achieving 100% Detection Precision, 89.9% F1-Score, 0.00% FPR, <3s full 65,535 port sweep, and 14/14 passing unit tests.
-3. **TryHackMe Top 30%:** Splunk: Exploring SPL (13,004+ LinkedIn impressions, 142 likes), Mr. Robot CTF badge, Advent of Cyber 2025 (Race Conditions), Guided Pentest: Web, Vulnversity, Blue.
-4. **Digital Footprint Analyzer:** Python & Flask OSINT reconnaissance and IP/ASN inspection dashboard.
-5. **College Campus LAN Network:** Multi-tier Cisco Packet Tracer topology with DHCP and OSPF routing.
+## Projects Engineered by Arnab Halder
+1. **Night Hunter** (https://night-hunter-0br7.onrender.com | https://github.com/ArnabHalder-CS/Night-Hunter): 31,000+ LOC 6-engine defensive security platform achieving 100% detection precision, 0.00% FPR, and <3s 65k port sweep.
+2. **BE A MASTERMIND — ROCK BANK LAB 2.0** (https://be-a-mastermind.onrender.com/ | https://rockbank-academy.onrender.com/): 20-challenge OWASP web pentesting range & hardened Student Academy with 73 passing tests.
+3. **Digital Footprint Analyzer** (https://github.com/ArnabHalder-CS/digital-footprint-analyzer): OSINT username & IP/ASN profiler.
+4. **College Campus LAN Network** (https://github.com/ArnabHalder-CS/COLLEGE-CAMPUS-LAN-NETWORK): Cisco Packet Tracer multi-tier OSPF/DHCP topology.

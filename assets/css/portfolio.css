@@ -514,8 +514,37 @@ body {
 /* Credentials & TryHackMe Vault */
 .vault-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
   gap: 16px;
+}
+.projects-bento {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+}
+.project-card {
+  padding: 26px 26px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 14px;
+}
+.project-card h3 {
+  font-family: var(--font-display);
+  font-size: 18.5px;
+  color: #fff;
+  margin-bottom: 6px;
+}
+.project-card p { font-size: 13.8px; color: var(--muted); }
+.tag-row { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 10px; }
+.tag-chip {
+  font-family: var(--font-mono);
+  font-size: 10.8px;
+  padding: 3px 9px;
+  border-radius: 999px;
+  background: rgba(56, 189, 248, 0.09);
+  border: 1px solid rgba(56, 189, 248, 0.24);
+  color: #bae6fd;
 }
 .cred-card { padding: 22px; display: flex; flex-direction: column; justify-content: space-between; gap: 14px; }
 .cred-top { display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; }
@@ -609,7 +638,7 @@ footer a { color: var(--cyan); text-decoration: none; }
 footer a:hover { text-decoration: underline; }
 
 @media (max-width: 960px) {
-  .hero-bento, .showcase-shell, .human-grid { grid-template-columns: 1fr; }
+  .hero-bento, .showcase-shell, .human-grid, .projects-bento { grid-template-columns: 1fr; }
   .kpi-strip { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 @media (max-width: 600px) {
