@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://arnabhalder-cs.github.io/sitemap.xml

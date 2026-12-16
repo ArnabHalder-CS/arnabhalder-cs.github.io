@@ -1,0 +1,22 @@
+# Arnab Halder
+
+> Cybersecurity & Ethical Hacking Student · AppSec & Python Developer · Mumbai, India
+> Creator & Lead Developer of **BE A MASTERMIND — ROCK BANK LAB 2.0**
+
+## Official Links
+- **Personal Portfolio:** https://arnabhalder-cs.github.io/
+- **Flagship Project Showcase:** https://be-a-mastermind.onrender.com/
+- **Live Cloud Cyber Range:** https://rockbank-academy.onrender.com/
+- **GitHub Profile:** https://github.com/ArnabHalder-CS
+- **GitHub Repository:** https://github.com/ArnabHalder-CS/rock-bank-lab
+- **Contact Email:** beamastermind.l4b@gmail.com
+
+## Education & Background
+- Pursuing **B.Sc. Information Technology (B.Sc. I.T.)** at **Elphinstone College, Mumbai**
+- Specialized training in **Cyber Security & Ethical Hacking with Gen AI** at **IT Vedant**
+
+## Key Projects Built by Arnab Halder
+1. **BE A MASTERMIND — ROCK BANK LAB 2.0:** 100% online cybersecurity academy + 20-challenge OWASP vulnerable simulated Indian banking sandbox (`/bank`), protected with `bcrypt`, strict CSP, Flood Shield, Virtual Waiting Room, PostgreSQL pooling, and QR/Code-128/HMAC certificates.
+2. **Night Hunter — Cybersecurity Toolkit:** Multi-algorithm cryptographic hashing, entropy auditing, phishing URL inspection, and Nmap/Scapy scanning.
+3. **Digital Footprint Analyzer:** Python/Flask OSINT reconnaissance tool.
+4. **College Campus LAN Network:** Multi-tier Cisco Packet Tracer topology with DHCP and OSPF routing.
