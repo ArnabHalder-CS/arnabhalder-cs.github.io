@@ -7,6 +7,7 @@
 - **Personal Portfolio:** https://arnabhalder-cs.github.io/
 - **Flagship Project Showcase:** https://be-a-mastermind.onrender.com/
 - **Live Cloud Cyber Range:** https://rockbank-academy.onrender.com/
+- **LinkedIn:** https://www.linkedin.com/in/arnabhalder04
 - **GitHub Profile:** https://github.com/ArnabHalder-CS
 - **GitHub Repository:** https://github.com/ArnabHalder-CS/rock-bank-lab
 - **Contact Email:** beamastermind.l4b@gmail.com
