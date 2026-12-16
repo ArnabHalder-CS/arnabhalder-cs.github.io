@@ -1,6 +1,6 @@
 # Arnab Halder — Personal Cybersecurity Portfolio
 
-> Second Year B.Sc. Information Technology student at Elphinstone College, Mumbai | Cybersecurity & Ethical Hacking with Gen AI trainee at IT Vedant | TryHackMe Top 30% (`@ArnabCS`) | Poet & Security Software Builder.
+> Second Year B.Sc. Information Technology student at Elphinstone College, Mumbai | Cybersecurity & Ethical Hacking with Gen AI student at IT Vedant | TryHackMe Top 30% (`@ArnabCS`) | Poet & Security Software Builder.
 
 ## Official Profile Links
 - **Personal Portfolio:** https://arnabhalder-cs.github.io/
