@@ -83,7 +83,7 @@
     projects: "Built 4 major engineering & security projects:\n1) Night Hunter (31K LOC, 6 engines, 100% precision, <3s 65k sweep)\n2) BE A MASTERMIND — ROCK BANK LAB 2.0 (20 OWASP challenges & hardened academy)\n3) Digital Footprint Analyzer (OSINT username & IP/ASN engine)\n4) College Campus LAN Network (Cisco OSPF + DHCP multi-tier topology)",
     creative: "Languages: English, Hindi, Bengali.\nBeyond code: Writing poetry & creative problem-solving — bringing lateral thinking to security analysis and product design.",
     skills: "30 verified skills: VAPT, SOC 1, Splunk, Kali Linux, Burp Suite, Metasploit, Nmap, Nessus, Nikto, Hydra, Wireshark, Python, Flask, C++, HTML, Cisco Packet Tracer, TCP/IP, Linux, Windows.",
-    contact: "LinkedIn: linkedin.com/in/arnabhalder04\nGitHub: github.com/ArnabHalder-CS\nTryHackMe: tryhackme.com/p/ArnabCS\nEmail: halderarnab827@gmail.com"
+    contact: "LinkedIn: linkedin.com/in/arnabhalder04\nGitHub: github.com/ArnabHalder-CS\nTryHackMe: tryhackme.com/p/ArnabCS\nInstagram: instagram.com/thecybercore04\nEmail: halderarnab827@gmail.com"
   };
 
   function runCommand(raw) {
