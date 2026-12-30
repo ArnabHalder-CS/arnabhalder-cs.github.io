@@ -26,6 +26,6 @@
 
 ## Projects Engineered by Arnab Halder
 1. **Night Hunter** (https://night-hunter-0br7.onrender.com | https://github.com/ArnabHalder-CS/Night-Hunter): 31,000+ LOC 6-engine defensive security platform achieving 100% detection precision, 0.00% FPR, and <3s 65k port sweep.
-2. **BE A MASTERMIND — ROCK BANK LAB 2.0** (https://be-a-mastermind.onrender.com/ | https://rockbank-academy.onrender.com/): 20-challenge OWASP web pentesting range & hardened Student Academy with 73 passing tests.
+2. **BE A MASTERMIND — ROCK BANK LAB 2.0** (https://beamastermind.pages.dev/ | https://rockbank-academy.onrender.com/): 62-module multi-range OWASP web, API, E-Commerce, Enterprise SSO & SOC Blue Team range plus MedVault & AeroGrid Boss Chains (`41+44` pytest verified).
 3. **Digital Footprint Analyzer** (https://github.com/ArnabHalder-CS/digital-footprint-analyzer): OSINT username & IP/ASN profiler.
 4. **College Campus LAN Network** (https://github.com/ArnabHalder-CS/COLLEGE-CAMPUS-LAN-NETWORK): Cisco Packet Tracer multi-tier OSPF/DHCP topology.
